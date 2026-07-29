@@ -17,5 +17,10 @@
   "bugs": {
     "url": "https://github.com/LucasMiguel06/S1_R1-AT1_PBE1/issues"
   },
-  "homepage": "https://github.com/LucasMiguel06/S1_R1-AT1_PBE1#readme"
+  "homepage": "https://github.com/LucasMiguel06/S1_R1-AT1_PBE1#readme",
+  "devDependencies": {
+    "@types/node": "^26.1.2",
+    "tsx": "^4.23.1",
+    "typescript": "^7.0.2"
+  }
 }
